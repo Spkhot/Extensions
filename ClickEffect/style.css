@@ -1,0 +1,187 @@
+.click-effect {
+  position: fixed;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  z-index: 999999;
+}
+
+.confetti {
+  width: 20px;
+  height: 20px;
+  background: radial-gradient(circle, #ff0, #f00);
+  border-radius: 50%;
+  animation: confetti-animation 1s ease-out forwards;
+}
+
+@keyframes confetti-animation {
+  0% { transform: translate(-50%, -50%) scale(1); opacity: 1; }
+  100% { transform: translate(-50%, -200%) scale(0.2); opacity: 0; }
+}
+
+.sparkle {
+  width: 15px;
+  height: 15px;
+  background: radial-gradient(circle, #0ff, #00f);
+  border-radius: 50%;
+  animation: sparkle-animation 1s ease-out forwards;
+}
+
+@keyframes sparkle-animation {
+  0% { transform: translate(-50%, -50%) scale(1); opacity: 1; }
+  100% { transform: translate(-50%, -100%) scale(0); opacity: 0; }
+}
+
+.ripple {
+  width: 20px;
+  height: 20px;
+  border: 2px solid #00f;
+  border-radius: 50%;
+  animation: ripple-animation 0.8s ease-out forwards;
+}
+
+@keyframes ripple-animation {
+  0% { transform: translate(-50%, -50%) scale(1); opacity: 0.6; }
+  100% { transform: translate(-50%, -50%) scale(5); opacity: 0; }
+}
+
+.burst {
+  width: 25px;
+  height: 25px;
+  background: radial-gradient(circle, #f0f, #f00);
+  border-radius: 50%;
+  animation: burst-animation 0.8s ease-out forwards;
+}
+
+@keyframes burst-animation {
+  0% { transform: translate(-50%, -50%) scale(0); opacity: 1; }
+  100% { transform: translate(-50%, -50%) scale(3); opacity: 0; }
+}
+
+.star {
+  width: 0;
+  height: 0;
+  border-left: 10px solid transparent;
+  border-right: 10px solid transparent;
+  border-bottom: 20px solid #ff0;
+  animation: star-animation 1s ease-out forwards;
+}
+
+@keyframes star-animation {
+  0% { transform: translate(-50%, -50%) rotate(0deg) scale(1); opacity: 1; }
+  100% { transform: translate(-50%, -200%) rotate(720deg) scale(0); opacity: 0; }
+}
+
+.emoji {
+  width: 20px;
+  height: 20px;
+  background: none;
+  color: #f00;
+  font-size: 20px;
+  line-height: 1;
+  content: "💥";
+  animation: emoji-animation 1s ease-out forwards;
+}
+
+.emoji::after {
+  content: "💥";
+  display: block;
+}
+
+@keyframes emoji-animation {
+  0% { transform: translate(-50%, -50%) scale(1); opacity: 1; }
+  100% { transform: translate(-50%, -200%) scale(0.5); opacity: 0; }
+}
+
+.heart {
+  width: 20px;
+  height: 20px;
+  background: red;
+  clip-path: polygon(50% 0%, 61% 11%, 75% 11%, 80% 30%, 50% 60%, 20% 30%, 25% 11%, 39% 11%);
+  animation: heart-animation 1s ease-out forwards;
+}
+
+@keyframes heart-animation {
+  0% { transform: translate(-50%, -50%) scale(1); opacity: 1; }
+  100% { transform: translate(-50%, -150%) scale(0); opacity: 0; }
+}
+
+.ring {
+  width: 20px;
+  height: 20px;
+  border: 2px solid #0f0;
+  border-radius: 50%;
+  animation: ring-animation 0.8s ease-out forwards;
+}
+
+@keyframes ring-animation {
+  0% { transform: translate(-50%, -50%) scale(1); opacity: 0.6; }
+  100% { transform: translate(-50%, -50%) scale(4); opacity: 0; }
+}
+
+.glow {
+  width: 20px;
+  height: 20px;
+  background: #0f0;
+  border-radius: 50%;
+  box-shadow: 0 0 10px #0f0, 0 0 20px #0f0;
+  animation: glow-animation 1s ease-out forwards;
+}
+
+@keyframes glow-animation {
+  0% { transform: translate(-50%, -50%) scale(1); opacity: 1; }
+  100% { transform: translate(-50%, -50%) scale(2); opacity: 0; }
+}
+
+.trail {
+  width: 2px;
+  height: 40px;
+  background: #ff0;
+  animation: trail-animation 0.8s ease-out forwards;
+}
+
+@keyframes trail-animation {
+  0% { transform: translate(-50%, -50%) rotate(0deg) scaleY(1); opacity: 1; }
+  100% { transform: translate(-50%, -200%) rotate(45deg) scaleY(0); opacity: 0; }
+}
+.rainbow-pulse {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: radial-gradient(circle at center, red, orange, yellow, green, blue, indigo, violet);
+  animation: rainbow-pulse-animation 1s ease-out forwards;
+}
+
+@keyframes rainbow-pulse-animation {
+  0% { transform: translate(-50%, -50%) scale(1); opacity: 1; }
+  100% { transform: translate(-50%, -50%) scale(4); opacity: 0; }
+}
+.spark-burst {
+  width: 10px;
+  height: 10px;
+  background: #fff;
+  border-radius: 50%;
+  box-shadow:
+    0 0 5px #fff,
+    0 0 10px #0ff,
+    0 0 15px #0ff,
+    0 0 20px #0ff;
+  animation: spark-burst-animation 0.8s ease-out forwards;
+}
+
+@keyframes spark-burst-animation {
+  0% { transform: translate(-50%, -50%) scale(1); opacity: 1; }
+  100% { transform: translate(-50%, -150%) scale(2); opacity: 0; }
+}
+.bubble-rise {
+  width: 15px;
+  height: 15px;
+  background: #0af;
+  border-radius: 50%;
+  opacity: 0.8;
+  animation: bubble-rise-animation 1s ease-out forwards;
+}
+
+@keyframes bubble-rise-animation {
+  0% { transform: translate(-50%, -50%) scale(1); opacity: 0.8; }
+  100% { transform: translate(-50%, -200%) scale(1.5); opacity: 0; }
+}

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Click Effect Options</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 15px; width: 200px; }
+    label { display: block; margin: 10px 0; }
+    select, input { width: 100%; margin-top: 5px; }
+  </style>
+</head>
+<body>
+  <h3>Click Effect</h3>
+  <label>
+    <input type="checkbox" id="toggle"> Enable Effect
+  </label>
+
+<label for="effect">Choose Effect:</label>
+<select id="effect">
+  <optgroup label="🎉 Explosions">
+    <option value="confetti">Confetti</option>
+    <option value="burst">Burst</option>
+    <option value="particle-burst">Particle Burst</option>
+    <option value="firework">Mini Firework</option>
+  </optgroup>
+
+  <optgroup label="✨ Sparkles & Stars">
+    <option value="sparkle">Sparkle</option>
+    <option value="star">Star</option>
+    <option value="star-shower">Star Shower</option>
+    <option value="trail">Trail Flicker</option>
+    <option value="spark-burst">Spark Burst</option>
+  </optgroup>
+
+  <optgroup label="💖 Cute & Fun">
+    <option value="emoji">Emoji Pop</option>
+    <option value="heart">Heart Pop</option>
+    <option value="balloon">Balloon Pop</option>
+    <option value="droplet">Droplet Splash</option>
+    <option value="bubble-rise">Bubble Rise</option>
+  </optgroup>
+
+  <optgroup label="💫 Rings & Glows">
+    <option value="ring">Ring Pulse</option>
+    <option value="glow">Glow Pulse</option>
+    <option value="ripple">Ripple</option>
+    <option value="rainbow-pulse">Rainbow Pulse</option>
+  </optgroup>
+</select>
+
+
+  <script src="popup.js"></script>
+</body>
+</html>

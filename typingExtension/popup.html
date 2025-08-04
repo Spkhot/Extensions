@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>TypeAnywhere</title>
+  <link rel="icon" href="images/logo.png" > 
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      padding: 20px;
+      width: 220px;
+      background: #1e1e2f;
+      color: #fff;
+      text-align: center;
+    }
+
+    .logo {
+      width: 50px;
+      height: 50px;
+      margin-bottom: 10px;
+    }
+
+    h3 {
+      margin: 5px 0 15px;
+      font-size: 1.2rem;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      cursor: pointer;
+      background: #4f46e5;
+      border: none;
+      border-radius: 25px;
+      color: #fff;
+      font-weight: bold;
+      transition: background 0.3s, transform 0.2s;
+    }
+
+    button:hover {
+      background: #4338ca;
+      transform: scale(1.03);
+    }
+
+    footer {
+      margin-top: 10px;
+      font-size: 0.7rem;
+      opacity: 0.7;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    #live-stats {
+      text-align: left;
+      margin-top: 15px;
+    }
+
+    #live-stats p {
+      margin: 4px 0;
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <img src="images/logo.png" alt="Logo" class="logo" />
+  <h3>TypeAnywhere</h3>
+  <button id="start-btn">Select Text</button>
+
+  <div id="live-stats" class="hidden">
+    <p>WPM: <span id="popup-wpm">0</span></p>
+    <p>Accuracy: <span id="popup-acc">100%</span></p>
+    <p>Mistakes: <span id="popup-mistakes">0</span></p>
+    <p>Time: <span id="popup-time">0s</span></p>
+  </div>
+
+  <footer>🚀 Practice on any website</footer>
+  <script src="popup.js"></script>
+</body>
+</html>

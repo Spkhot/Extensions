@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Chrome Session Weaver</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <header class="header">
+        <h1>Session Weaver</h1>
+        <button id="reset-button" title="Start a fresh session">Clear Session</button>
+    </header>
+
+    <main class="main-content">
+        <details class="journey-section" open>
+            <summary>Active Journeys</summary>
+            <div id="active-container">
+                <p class="placeholder">No active journeys. Start browsing to see your map grow!</p>
+            </div>
+        </details>
+
+        <details class="journey-section">
+            <summary>Recently Closed</summary>
+            <div id="closed-container">
+                <p class="placeholder">No closed journeys in this session.</p>
+            </div>
+        </details>
+    </main>
+</body>
+<script src="popup.js"></script>
+</html>

@@ -1,0 +1,67 @@
+/* Container for the text being typed */
+.tp-container {
+  font-family: monospace;
+}
+
+.tp-char.faint {
+  opacity: 0.3;
+}
+
+.tp-char.solid {
+  opacity: 1;
+}
+
+.tp-caret {
+  display: inline-block;
+  width: 2px;
+  height: 1em;
+  background: #000;
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  0% { opacity: 1; }
+  50% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+/* Stats bar pinned top-right */
+#tp-stats {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: #1e1e2f;
+  color: #fff;
+  padding: 10px 15px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: 'Segoe UI', sans-serif;
+  box-shadow: 0 0 8px rgba(0,0,0,0.2);
+  z-index: 9999;
+}
+
+/* Controls right below stats bar */
+#tp-controls {
+  position: fixed;
+  top: 80px;   /* about 60px below stats bar */
+  right: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+#tp-controls button {
+  margin: 5px 0;
+  padding: 8px 14px;
+  background: #4f46e5;
+  border: none;
+  color: #fff;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+#tp-controls button:hover {
+  background: #4338ca;
+  transform: scale(1.05);
+}

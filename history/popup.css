@@ -1,0 +1,163 @@
+/* popup.css - New Attractive UI */
+:root {
+    --bg-color: #f7f7f7;
+    --text-color: #2c3e50;
+    --primary-color: #3498db;
+    --border-color: #e0e0e0;
+    --header-bg: #ffffff;
+    --placeholder-color: #7f8c8d;
+    --active-node-bg: #eaf5fc;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    width: 380px;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    margin: 0;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 12px;
+    background-color: var(--header-bg);
+    border-bottom: 1px solid var(--border-color);
+}
+
+h1 {
+    font-size: 16px;
+    margin: 0;
+    font-weight: 600;
+}
+
+#reset-button {
+    background-color: #ecf0f1;
+    border: 1px solid #bdc3c7;
+    border-radius: 5px;
+    cursor: pointer;
+    padding: 5px 10px;
+    font-size: 12px;
+    font-weight: 500;
+    transition: background-color 0.2s;
+}
+
+#reset-button:hover {
+    background-color: #dfe4e6;
+}
+
+.main-content {
+    padding: 8px;
+}
+
+.journey-section {
+    margin-bottom: 8px;
+}
+
+.journey-section summary {
+    font-weight: 600;
+    padding: 8px;
+    cursor: pointer;
+    list-style: none; /* Remove default arrow */
+    position: relative;
+    transition: background-color 0.2s;
+    border-radius: 5px;
+}
+
+.journey-section summary:hover {
+    background-color: #ecf0f1;
+}
+
+.journey-section summary::-webkit-details-marker {
+    display: none; /* Hide arrow in Chrome */
+}
+
+.journey-section summary::before { /* Custom arrow */
+    content: '▶';
+    position: absolute;
+    left: -2px;
+    top: 9px;
+    font-size: 10px;
+    transform: rotate(0deg);
+    transition: transform 0.2s;
+}
+
+.journey-section[open] > summary::before {
+    transform: rotate(90deg);
+}
+
+.placeholder {
+    font-style: italic;
+    color: var(--placeholder-color);
+    padding: 16px;
+    text-align: center;
+    font-size: 13px;
+}
+
+/* Tree Styling */
+.tree ul {
+    list-style: none;
+    padding-left: 20px;
+    margin: 4px 0;
+    position: relative;
+}
+
+.tree li {
+    padding: 4px 0;
+    position: relative;
+}
+
+/* Tree Lines */
+.tree ul::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 1px;
+    background-color: var(--border-color);
+}
+.tree li::before {
+    content: '';
+    position: absolute;
+    top: 14px;
+    left: -20px;
+    width: 15px;
+    height: 1px;
+    background-color: var(--border-color);
+}
+
+.tree a {
+    text-decoration: none;
+    color: var(--text-color);
+    display: flex;
+    align-items: center;
+    padding: 4px;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+}
+
+.tree a:hover {
+    background-color: #ecf0f1;
+    color: var(--primary-color);
+}
+
+.tree .node-title {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    font-size: 13px;
+}
+
+.tree img {
+    width: 16px;
+    height: 16px;
+    margin-right: 8px;
+    flex-shrink: 0;
+}
+
+.tree .active-node {
+    background-color: var(--active-node-bg);
+    font-weight: 600;
+}
